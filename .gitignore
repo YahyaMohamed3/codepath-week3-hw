@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+
+# Notebook and OS artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Large generated model weights
+model/*.safetensors
+model/*.bin
+takemeter-model/
+outputs/
+
+# Completed second-annotator sheets contain human annotations
+data/second_annotator_completed.csv
+takemeter_project_bundle.zip

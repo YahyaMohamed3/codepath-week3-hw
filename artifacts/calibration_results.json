@@ -1,0 +1,98 @@
+{
+  "example_count": 30,
+  "bins": 10,
+  "expected_calibration_error": 0.26711631933333335,
+  "multiclass_brier_score": 0.5857512437138871,
+  "bin_results": [
+    {
+      "bin": "[0.0, 0.1)",
+      "lower_bound": 0.0,
+      "upper_bound": 0.1,
+      "count": 0,
+      "average_confidence": null,
+      "empirical_accuracy": null,
+      "calibration_gap": null
+    },
+    {
+      "bin": "[0.1, 0.2)",
+      "lower_bound": 0.1,
+      "upper_bound": 0.2,
+      "count": 0,
+      "average_confidence": null,
+      "empirical_accuracy": null,
+      "calibration_gap": null
+    },
+    {
+      "bin": "[0.2, 0.3)",
+      "lower_bound": 0.2,
+      "upper_bound": 0.3,
+      "count": 3,
+      "average_confidence": 0.274208,
+      "empirical_accuracy": 0.666667,
+      "calibration_gap": 0.392458
+    },
+    {
+      "bin": "[0.3, 0.4)",
+      "lower_bound": 0.3,
+      "upper_bound": 0.4,
+      "count": 15,
+      "average_confidence": 0.355716,
+      "empirical_accuracy": 0.533333,
+      "calibration_gap": 0.177617
+    },
+    {
+      "bin": "[0.4, 0.5)",
+      "lower_bound": 0.4,
+      "upper_bound": 0.5,
+      "count": 6,
+      "average_confidence": 0.437632,
+      "empirical_accuracy": 0.666667,
+      "calibration_gap": 0.229034
+    },
+    {
+      "bin": "[0.5, 0.6)",
+      "lower_bound": 0.5,
+      "upper_bound": 0.6,
+      "count": 6,
+      "average_confidence": 0.533725,
+      "empirical_accuracy": 1.0,
+      "calibration_gap": 0.466275
+    },
+    {
+      "bin": "[0.6, 0.7)",
+      "lower_bound": 0.6,
+      "upper_bound": 0.7,
+      "count": 0,
+      "average_confidence": null,
+      "empirical_accuracy": null,
+      "calibration_gap": null
+    },
+    {
+      "bin": "[0.7, 0.8)",
+      "lower_bound": 0.7,
+      "upper_bound": 0.8,
+      "count": 0,
+      "average_confidence": null,
+      "empirical_accuracy": null,
+      "calibration_gap": null
+    },
+    {
+      "bin": "[0.8, 0.9)",
+      "lower_bound": 0.8,
+      "upper_bound": 0.9,
+      "count": 0,
+      "average_confidence": null,
+      "empirical_accuracy": null,
+      "calibration_gap": null
+    },
+    {
+      "bin": "[0.9, 1.0]",
+      "lower_bound": 0.9,
+      "upper_bound": 1.0,
+      "count": 0,
+      "average_confidence": null,
+      "empirical_accuracy": null,
+      "calibration_gap": null
+    }
+  ]
+}

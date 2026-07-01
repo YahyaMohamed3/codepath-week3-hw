@@ -1,0 +1,12 @@
+accelerate>=0.27
+datasets>=2.17
+gradio>=4.0
+matplotlib>=3.8
+numpy>=1.26
+pandas>=2.1
+pytest>=8.0
+python-dotenv>=1.0
+scikit-learn>=1.4
+torch>=2.1
+transformers>=4.38
+

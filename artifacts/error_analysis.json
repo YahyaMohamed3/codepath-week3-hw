@@ -1,0 +1,172 @@
+{
+  "example_count": 30,
+  "error_count": 10,
+  "error_rate": 0.3333333333333333,
+  "mean_confidence_correct": 0.42734829187393186,
+  "mean_confidence_incorrect": 0.3439544588327408,
+  "true_label_distribution": {
+    "analysis": 7,
+    "hot_take": 7,
+    "news": 9,
+    "reaction": 7
+  },
+  "predicted_label_distribution": {
+    "analysis": 9,
+    "hot_take": 1,
+    "news": 13,
+    "reaction": 7
+  },
+  "confusion_pairs": [
+    {
+      "true_label": "hot_take",
+      "predicted_label": "reaction",
+      "count": 3
+    },
+    {
+      "true_label": "hot_take",
+      "predicted_label": "analysis",
+      "count": 2
+    },
+    {
+      "true_label": "reaction",
+      "predicted_label": "news",
+      "count": 2
+    },
+    {
+      "true_label": "analysis",
+      "predicted_label": "news",
+      "count": 1
+    },
+    {
+      "true_label": "hot_take",
+      "predicted_label": "news",
+      "count": 1
+    },
+    {
+      "true_label": "reaction",
+      "predicted_label": "analysis",
+      "count": 1
+    }
+  ],
+  "strongest_directional_confusion": [
+    {
+      "true_label": "hot_take",
+      "predicted_label": "reaction",
+      "count": 3
+    }
+  ],
+  "hot_take_to_reaction_count": 3,
+  "hot_take_to_reaction_is_strongest": true,
+  "errors": [
+    {
+      "example_id": 91,
+      "text": "Jaylen Brown called ESPN unethical and described Stephen A. Smith as its public face. He said the Celtics had lost many players through salary-driven moves but still remained competitive.",
+      "true_label": "hot_take",
+      "predicted_label": "news",
+      "confidence": 0.4348938763141632,
+      "prob_analysis": 0.26229274,
+      "prob_hot_take": 0.17848368,
+      "prob_reaction": 0.1243297,
+      "prob_news": 0.43489388
+    },
+    {
+      "example_id": 17,
+      "text": "Jaylen Brown re adds an Instagram reel talking about how there's a clear agenda against him in the NBA Jaylen Brown re-added this reel to his Instagram story talking about how the NBA has a clear agenda against him, and the reel also talks about how 'A few years ago, the Celtics tried to trade him for Kevin Durant, that trade ultimately didn't come to fruition' and 'You look at this year, they put him in the trade offer for Giannis Antetokounmpo'.",
+      "true_label": "reaction",
+      "predicted_label": "news",
+      "confidence": 0.4216586053371429,
+      "prob_analysis": 0.29927766,
+      "prob_hot_take": 0.15342039,
+      "prob_reaction": 0.12564333,
+      "prob_news": 0.4216586
+    },
+    {
+      "example_id": 163,
+      "text": "If I\u2019m Charlotte I\u2019m selling high on a dude who\u2019s not just constantly injured but is also an absolute stone cold moron.",
+      "true_label": "hot_take",
+      "predicted_label": "reaction",
+      "confidence": 0.3794827163219452,
+      "prob_analysis": 0.17686445,
+      "prob_hot_take": 0.24750748,
+      "prob_reaction": 0.37948272,
+      "prob_news": 0.19614537
+    },
+    {
+      "example_id": 61,
+      "text": "What is your teams unfortunate reality? For my team Minnesota I think its that we wont win a ring without a second big man center. One of the big reasons the Spurs beat us and then the Thunder is that they have a reliable big man in Kornet to sub in when Wemby isnt doing well. Minnesota does not have that yet and Rudy does not have the age or stamina to go toe to toe with the best all game anymore.",
+      "true_label": "hot_take",
+      "predicted_label": "analysis",
+      "confidence": 0.3405584692955017,
+      "prob_analysis": 0.34055847,
+      "prob_hot_take": 0.22136824,
+      "prob_reaction": 0.17357488,
+      "prob_news": 0.26449844
+    },
+    {
+      "example_id": 64,
+      "text": "What's the worst loss your team has suffered? For my team its the 94 Finals. The closest they ever got to winning it all with Patrick Ewing. In a year that Jordan was out playing baseball the East was wide open for the taking and the Knicks emerged victorious. But unfortunately they ran into another all time great in Hakeem Olajuwon.",
+      "true_label": "reaction",
+      "predicted_label": "analysis",
+      "confidence": 0.3405125737190246,
+      "prob_analysis": 0.34051257,
+      "prob_hot_take": 0.21632537,
+      "prob_reaction": 0.1598641,
+      "prob_news": 0.28329802
+    },
+    {
+      "example_id": 166,
+      "text": "Feels like a steal for the Hornets.",
+      "true_label": "hot_take",
+      "predicted_label": "reaction",
+      "confidence": 0.3260623216629028,
+      "prob_analysis": 0.18033712,
+      "prob_hot_take": 0.28411597,
+      "prob_reaction": 0.32606232,
+      "prob_news": 0.20948464
+    },
+    {
+      "example_id": 149,
+      "text": "That's a good haul for Milwaukee.",
+      "true_label": "hot_take",
+      "predicted_label": "reaction",
+      "confidence": 0.3217468857765198,
+      "prob_analysis": 0.20000663,
+      "prob_hot_take": 0.2627124,
+      "prob_reaction": 0.3217469,
+      "prob_news": 0.21553409
+    },
+    {
+      "example_id": 39,
+      "text": "[Jaylen Brown] Analytics have are ruining the game we playing AI hoops. Nobody has won more combined regular season and playoff games since I entered the league 10 years ago. Analytics nowadays used to discredit and control narratives. Roll the ball out none of these guys better than me on both ends who does he work for.",
+      "true_label": "reaction",
+      "predicted_label": "news",
+      "confidence": 0.308920681476593,
+      "prob_analysis": 0.26971877,
+      "prob_hot_take": 0.22884966,
+      "prob_reaction": 0.1925109,
+      "prob_news": 0.30892068
+    },
+    {
+      "example_id": 35,
+      "text": "The Pistons really have to decide if Jalen Duren is worth $287 million after that Cavs series. I like Duren but this is such a weird spot. Dude looked like a superstar all regular season, made All-NBA, helped us win 60 games. Then the playoffs started and every rebound became negotiable. Now he's eligible for almost $300 million and Detroit's first offer wasn't even close. Duren's probably thinking I made All-NBA, pay me. The Pistons are probably thinking yeah we also watched the playoffs. If they let him walk and he turns into prime Dwight Howard somewhere else I'm deleting the app.",
+      "true_label": "hot_take",
+      "predicted_label": "analysis",
+      "confidence": 0.3033950626850128,
+      "prob_analysis": 0.30339506,
+      "prob_hot_take": 0.20493634,
+      "prob_reaction": 0.19439253,
+      "prob_news": 0.2972761
+    },
+    {
+      "example_id": 136,
+      "text": "The 2nd round picks in 32 & 33 are irrelevant.. But I don\u2019t understand the swaps.. Like Minnesota theoretically should be solid.. & picks should be in the 20\u2019s.. so you might not be swapping picks with them.. They must of wanted to get off Lamelo desperately..",
+      "true_label": "analysis",
+      "predicted_label": "news",
+      "confidence": 0.2623133957386017,
+      "prob_analysis": 0.26155955,
+      "prob_hot_take": 0.25220293,
+      "prob_reaction": 0.22392409,
+      "prob_news": 0.2623134
+    }
+  ]
+}

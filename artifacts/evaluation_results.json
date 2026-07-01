@@ -1,0 +1,35 @@
+{
+  "test_set_size": 30,
+  "locked_test_signature": "77bbad196d5391578640e95587d520252cfda5d1c04705c3aa1d6a27b0198085",
+  "baseline_and_corrected_same_examples_and_order": true,
+  "label_map": {
+    "analysis": 0,
+    "hot_take": 1,
+    "reaction": 2,
+    "news": 3
+  },
+  "base_model": "distilbert-base-uncased",
+  "initial_experiment": {
+    "accuracy": 0.5,
+    "macro_f1": 0.41,
+    "weighted_f1": 0.42,
+    "hot_take_f1": 0.0,
+    "note": "Model never predicted hot_take; baseline outperformed this run."
+  },
+  "groq_baseline": {
+    "accuracy": 0.6666666666666666,
+    "macro_f1": 0.641941391941392,
+    "weighted_f1": 0.6562881562881562,
+    "parseable_responses": 30,
+    "total_responses": 30
+  },
+  "corrected_finetuned": {
+    "accuracy": 0.6666666666666666,
+    "macro_precision": 0.7326007326007327,
+    "macro_recall": 0.6428571428571428,
+    "macro_f1": 0.5974025974025974,
+    "weighted_f1": 0.6121212121212121
+  },
+  "corrected_beats_baseline_accuracy": false,
+  "corrected_beats_baseline_macro_f1": false
+}
